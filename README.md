@@ -72,7 +72,7 @@
 - **HallucinationNerd** — published in MDPI Information
 - **JobMatch** — SSRN preprint, submitted to Applied Intelligence
 - **DataFusion cost model** — research with Professor Boris Grot at the University of Edinburgh
-- **ScientficPerplexity** — with UBC
+- **ScientificPerplexity** — with UBC
 
 <sub>Focused on RAG systems, agent frameworks, observability, protocol tooling, and practical reliability work in open-source codebases.</sub>
 
@@ -113,7 +113,7 @@
 | <img src="https://raw.githubusercontent.com/Harsh23Kashyap/Harsh23Kashyap/master/assets/logos/ucla.png" height="44" alt="UCLA" /> | **University of California, Los Angeles** | NDN (Named Data Networking) · Ownly |
 | <img src="https://raw.githubusercontent.com/Harsh23Kashyap/Harsh23Kashyap/master/assets/logos/edinburgh.png" height="44" alt="Edinburgh" /> | **University of Edinburgh** | Odyssey / DataFusion cost model (Prof. Boris Grot) |
 | <img src="https://raw.githubusercontent.com/Harsh23Kashyap/Harsh23Kashyap/master/assets/logos/thapar.png" height="44" alt="Thapar" /> | **Thapar Institute** | HS Pannu — demosaicing research |
-| <img src="https://raw.githubusercontent.com/Harsh23Kashyap/Harsh23Kashyap/master/assets/logos/ubc.png" height="44" alt="UBC" /> | **University of British Columbia** | ScientficPerplexity — scientific literature query system (Prof. L.A.K.S.) |
+| <img src="https://raw.githubusercontent.com/Harsh23Kashyap/Harsh23Kashyap/master/assets/logos/ubc.png" height="44" alt="UBC" /> | **University of British Columbia** | ScientificPerplexity — scientific literature query system (Prof. L.A.K.S.) |
 
 </details>
 
@@ -126,7 +126,7 @@
 | [**HallucinationNerd**](https://www.mdpi.com/2078-2489/17/11/1053) | MDPI Information, 2026 | Second author, published |
 | [**An Auditable, Calibrated, and Explainable Multi-Agent System for Job-Candidate Recommendation**](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7540530) | SSRN preprint, 2026; submitted to Applied Intelligence | Co-first and corresponding author |
 | [**When Is the Expensive Method Worth It? A Content-Driven Analysis of Classical Bayer Demosaicing**](https://arxiv.org/abs/2611.20854) | arXiv preprint, 2026; submitted to Signal, Image and Video Processing | Second author |
-| **Monitoring Unplanned Construction Using Satellite Change Detection** | AIDLHCSY 2027 | Co-author, submitted |
+| [**Monitoring Unplanned Construction Using Satellite Change Detection**](https://arxiv.org/abs/2611.24190) | arXiv preprint, 2026; submitted to AIDLHCSY 2027 | Co-author |
 | **NewsNerd** | NYU, Prof. Dennis Shasha | Active research |
 
 ---
