@@ -39,7 +39,7 @@
 | **Building** | Large-scale compliance infrastructure |
 | **Open-source work** | Retrieval correctness · agent runtime hardening · plugin triggers · sandbox safety · observability · protocol tooling |
 | **Exploring** | RAGFlow · LangGraph · Dify · Infinity · pydantic-ai · OpenHands · llama_index · fastmcp · together-python · openinference · Phoenix · Ragas · Qdrant |
-| **Research** | CustomNerd (NYU, published at MDPI Electronics) · InvestorNerd (arXiv preprint) · HallucinationNerd (published in MDPI Information) · JobMatch (SSRN preprint, submitted to Applied Intelligence) · Odyssey / DataFusion cost modelling (Edinburgh) · ScientificPerplexity (UBC) |
+| **Research** | CustomNerd (NYU, published at MDPI Electronics) · InvestorNerd (arXiv preprint) · HallucinationNerd (published in MDPI Information) · JobMatch (SSRN preprint, submitted to Applied Intelligence) · Odyssey / DataFusion cost modelling (Edinburgh) · ScientificPerplexity (UBC) · Whamm tier-overhead study (independent) · GraB 7-seed check (independent) |
 
 ---
 
@@ -62,6 +62,7 @@
 | **RAG infra** | `infiniflow/ragflow` — agent inputs, DeepDoc parsing, clustering, and retrieval-quality edge cases. |
 | **Agent frameworks** | `langgenius/dify`, `dify-sandbox`, and `dify-official-plugins` — sandboxing, plugin auth, and model-provider plumbing. |
 | **LLM observability** | `langfuse/langfuse` and the `neatlogs` SDKs — endpoint validation, transport replay guards, SDK init consistency, span routing, and provider isolation. Interested in OTel-native tracing, evals, and feedback loops. |
+| **Agent debugging** | `neatlogs/neatroots` — core team and code owner for the checks, the check library and the docs: model-free check rules (unrecovered tool failure, required-before ordering, soft tool failure, context growth, tool cycles) and a headless `neatroots check` for CI. |
 | **Vector & AI-native DBs** | `qdrant-client`, `infinity`, and `ragas` — evaluation harnesses for CustomNerd outputs. |
 | **Protocols & mobility** | `named-data/ndnd` security/CRL work · background in 5G protocol testing. |
 
@@ -73,6 +74,8 @@
 - **JobMatch** — SSRN preprint, submitted to Applied Intelligence
 - **DataFusion cost model** — research with Professor Boris Grot at the University of Edinburgh
 - **ScientficPerplexity** — with UBC
+- **Whamm monitor overhead across compiler tiers** — independent, self-directed, unpublished: kept a 2025 OOPSLA paper's instrumented WebAssembly modules fixed and changed only the compiler. On V8, instruction counting's share of run time fell to 0.30 while the two per-site monitors rose to 2.12 and 2.24 times, in 23 of 24 programs. [repo](https://github.com/Harsh23Kashyap/whamm-tier-overhead) · [site](https://harsh23kashyap.github.io/whamm-tier-overhead/)
+- **GraB against random reshuffling, 7 seeds** — independent, self-directed, unpublished: NumPy reimplementation of the paper's MNIST experiment, sealed plan, 7 fresh seeds. GraB's epoch-10 training loss was lower on 7 of 7 seeds, mean gap 0.0287 (95% interval 0.0220 to 0.0354). [repo](https://github.com/Harsh23Kashyap/grab-permutation-order-check) · [site](https://harsh23kashyap.github.io/grab-permutation-order-check/)
 
 <sub>Focused on RAG systems, agent frameworks, observability, protocol tooling, and practical reliability work in open-source codebases.</sub>
 
