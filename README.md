@@ -25,7 +25,7 @@
 - SDE II at Amazon, working on large-scale compliance infrastructure
 - Previously SWE II: macOS tooling, 5G protocol testing, LLM triage automation - 80% adoption on internal tools, 40% faster incident resolution, $720K annual savings
 - Earlier: PayPal full-time; internships at Apple, Tata 1mg, Cisco, Licious, YASH Technologies
-- Open-source engineering across RAG and agent infra: retrieval correctness, agent runtime hardening, plugin triggers, sandbox safety, observability, protocol tooling - 230+ merged PRs upstream, most in RAGFlow (66), Dify (68 across core and official plugins), Infinity (17), OpenInference (13) and Haystack (8)
+- Open-source engineering across RAG and agent infra: retrieval correctness, agent runtime hardening, plugin triggers, sandbox safety, observability, protocol tooling - 230+ merged PRs upstream, most in RAGFlow (66), Dify (68), Infinity (17), OpenInference (13) and Haystack (8)
 - Research with NYU, WSU, UCLA, UBC, Edinburgh - CustomNerd published at MDPI Electronics, InvestorNerd on arXiv, HallucinationNerd published in MDPI Information, JobMatch preprint on SSRN, submitted to Applied Intelligence
 - B.E. CSE, Thapar Institute - CGPA 9.71, top 0.5% merit scholarship
 - 1,724 LeetCode (568 easy / 917 medium / 239 hard, rating ~1,693) · 450+ Topmate sessions at 4.3/5
@@ -124,9 +124,9 @@
 
 | Work | Venue | Status |
 | --- | --- | --- |
-| [**CustomNerd: A Framework and Tool for Fast Deployment of Production-Ready Expertise-Based QA Systems**](https://www.mdpi.com/2079-9292/15/14/3041) | MDPI Electronics, 2026 | First author, published |
+| [**CustomNerd: A Framework and Tool for Fast Deployment of Production-Ready Expertise-Based QA Systems**](https://www.mdpi.com/2079-9292/15/14/3041) | MDPI Electronics 15(14):3041, 2026 · DOI 10.3390/electronics15143041 | First author, published |
 | [**InvestorNerd**](https://arxiv.org/abs/2609.24658) | arXiv preprint, 2026 | Fourth author, preprint |
-| [**HallucinationNerd**](https://www.mdpi.com/2078-2489/17/11/1053) | MDPI Information, 2026 | Second author, published |
+| [**HallucinationNerd**](https://www.mdpi.com/2078-2489/17/11/1053) | MDPI Information 17(11):1053, 2026 · DOI 10.3390/info17111053 | Second author, published |
 | [**An Auditable, Calibrated, and Explainable Multi-Agent System for Job-Candidate Recommendation**](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7540530) | SSRN preprint, 2026; submitted to Applied Intelligence | Co-first and corresponding author |
 | [**When Is the Expensive Method Worth It? A Content-Driven Analysis of Classical Bayer Demosaicing**](https://arxiv.org/abs/2611.20854) | arXiv preprint, 2026; submitted to Signal, Image and Video Processing | Second author |
 | **Monitoring Unplanned Construction Using Satellite Change Detection** | AIDLHCSY 2027 | Co-author, submitted |
