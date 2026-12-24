@@ -25,10 +25,10 @@
 - SDE II at Amazon, working on large-scale compliance infrastructure
 - Previously SWE II: macOS tooling, 5G protocol testing, LLM triage automation - 80% adoption on internal tools, 40% faster incident resolution, $720K annual savings
 - Earlier: PayPal full-time; internships at Apple, Tata 1mg, Cisco, Licious, YASH Technologies
-- Open-source engineering across RAG and agent infra: retrieval correctness, agent runtime hardening, plugin triggers, sandbox safety, observability, protocol tooling - 286 merged PRs upstream, most in RAGFlow (59), Dify (30), OpenInference (13) and Haystack (8)
+- Open-source engineering across RAG and agent infra: retrieval correctness, agent runtime hardening, plugin triggers, sandbox safety, observability, protocol tooling - 230+ merged PRs upstream, most in RAGFlow (66), Dify (68 across core and official plugins), Infinity (17), OpenInference (13) and Haystack (8)
 - Research with NYU, WSU, UCLA, UBC, Edinburgh - CustomNerd published at MDPI Electronics, InvestorNerd on arXiv, HallucinationNerd published in MDPI Information, JobMatch preprint on SSRN, submitted to Applied Intelligence
 - B.E. CSE, Thapar Institute - CGPA 9.71, top 0.5% merit scholarship
-- 1,724 LeetCode (569 easy / 916 medium / 239 hard, rating ~1,693) · 450+ Topmate sessions at 4.3/5
+- 1,724 LeetCode (568 easy / 917 medium / 239 hard, rating ~1,693) · 450+ Topmate sessions at 4.3/5
 
 ---
 
@@ -50,8 +50,8 @@
 <div align="center">
 
 [![Open Source](https://img.shields.io/badge/Open%20Source-RAG%20%26%20Agent%20Systems-21262D?style=flat-square&labelColor=161B22&logo=github&logoColor=E8C547)](https://github.com/Harsh23Kashyap)
-[![Upstream Projects](https://img.shields.io/badge/Upstream%20Projects-8%2B-21262D?style=flat-square&labelColor=161B22&logo=github&logoColor=E8C547)](https://github.com/Harsh23Kashyap?tab=repositories&q=&type=source)
-[![Repositories](https://img.shields.io/badge/Repositories-103-21262D?style=flat-square&labelColor=161B22&logo=github&logoColor=E8C547)](https://github.com/Harsh23Kashyap?tab=repositories)
+[![Upstream Projects](https://img.shields.io/badge/Upstream%20Projects-25%2B-21262D?style=flat-square&labelColor=161B22&logo=github&logoColor=E8C547)](https://github.com/Harsh23Kashyap?tab=repositories&q=&type=source)
+[![Repositories](https://img.shields.io/badge/Repositories-660-21262D?style=flat-square&labelColor=161B22&logo=github&logoColor=E8C547)](https://github.com/Harsh23Kashyap?tab=repositories)
 
 </div>
 
@@ -69,7 +69,7 @@
 ### Research
 
 - **CustomNerd** — published at MDPI Electronics
-- **InvestorNerd** — published on arXiv
+- **InvestorNerd** — preprint on arXiv
 - **HallucinationNerd** — published in MDPI Information
 - **JobMatch** — SSRN preprint, submitted to Applied Intelligence
 - **DataFusion cost model** — research with Professor Boris Grot at the University of Edinburgh
@@ -310,7 +310,7 @@ Chatify (formerly CustomChat) - a configurable chat app with source-backed answe
 <a href="https://github.com/Harsh23Kashyap/openinference">
 <img src="https://cdn.simpleicons.org/opentelemetry/E8C547" height="40" alt="OpenInference" /><br />
 <sub><b>OpenInference</b></sub><br />
-<sub>LLM tracing · 12 merged fixes</sub>
+<sub>LLM tracing · 13 merged fixes</sub>
 </a>
 </td>
 <td align="center" width="20%">
