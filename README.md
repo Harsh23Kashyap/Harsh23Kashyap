@@ -25,7 +25,7 @@
 - SDE II at Amazon, working on large-scale compliance infrastructure
 - Previously SWE II: macOS tooling, 5G protocol testing, LLM triage automation - 80% adoption on internal tools, 40% faster incident resolution, $720K annual savings
 - Earlier: PayPal full-time; internships at Apple, Tata 1mg, Cisco, Licious, YASH Technologies
-- Open-source engineering across RAG and agent infra: retrieval correctness, agent runtime hardening, plugin triggers, sandbox safety, observability, protocol tooling - 230+ merged PRs upstream, most in RAGFlow (66), Dify (68), Infinity (17), OpenInference (13) and Haystack (8)
+- Open-source engineering across RAG and agent infra: retrieval correctness, agent runtime hardening, plugin triggers, sandbox safety, observability, protocol tooling - 230+ merged PRs upstream, most in RAGFlow (66), Dify (68), Infinity (17), OpenInference (13), openlit (10) and Haystack (8)
 - Research with NYU, WSU, UCLA, UBC, Edinburgh - CustomNerd published at MDPI Electronics, InvestorNerd on arXiv, HallucinationNerd published in MDPI Information, JobMatch preprint on SSRN, submitted to Applied Intelligence
 - B.E. CSE, Thapar Institute - CGPA 9.71, top 0.5% merit scholarship
 - 1,724 LeetCode (568 easy / 917 medium / 239 hard, rating ~1,693) · 450+ Topmate sessions at 4.3/5
