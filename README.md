@@ -11,7 +11,7 @@
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-21262D?style=flat-square&labelColor=161B22&logo=netlify&logoColor=E8C547)](https://harshkashyapportfolio.netlify.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-21262D?style=flat-square&labelColor=161B22&logo=linkedin&logoColor=E8C547)](https://www.linkedin.com/in/harsh-kashyap/)
 [![LeetCode](https://img.shields.io/badge/LeetCode-1724%20Solved-21262D?style=flat-square&labelColor=161B22&logo=leetcode&logoColor=E8C547)](https://leetcode.com/u/Harsh23Kashyap/)
-[![Topmate](https://img.shields.io/badge/Topmate-450%2B%20Sessions-21262D?style=flat-square&labelColor=161B22&logo=googlemeet&logoColor=E8C547)](https://topmate.io/harsh_kashyap)
+[![Topmate](https://img.shields.io/badge/Topmate-460%2B%20Sessions-21262D?style=flat-square&labelColor=161B22&logo=googlemeet&logoColor=E8C547)](https://topmate.io/harsh_kashyap)
 [![Email](https://img.shields.io/badge/Email-Contact-21262D?style=flat-square&labelColor=161B22&logo=gmail&logoColor=E8C547)](mailto:harsh.kashyap2001@gmail.com)
 
 </div>
@@ -25,10 +25,10 @@
 - SDE II at Amazon, working on large-scale compliance infrastructure
 - Previously SWE II: macOS tooling, 5G protocol testing, LLM triage automation - 80% adoption on internal tools, 40% faster incident resolution, $720K annual savings
 - Earlier: PayPal full-time; internships at Apple, Tata 1mg, Cisco, Licious, YASH Technologies
-- Open-source engineering across RAG and agent infra: retrieval correctness, agent runtime hardening, plugin triggers, sandbox safety, observability, protocol tooling - 290+ merged PRs upstream as of 28 December 2026, most in RAGFlow (66), Dify (30), Infinity (17), OpenInference (13), openlit (12) and Haystack (8)
+- Open-source engineering across RAG and agent infra: retrieval correctness, agent runtime hardening, plugin triggers, sandbox safety, observability, protocol tooling - 236 merged PRs in 27 third-party projects as of 29 December 2026, research project repos excluded, most in RAGFlow (66), Dify (30), its official plugins (38), Infinity (17), OpenInference (13), openlit (12) and Haystack (8)
 - Research with NYU, WSU, UCLA, UBC, Edinburgh - CustomNerd published at MDPI Electronics, InvestorNerd on arXiv, HallucinationNerd published in MDPI Information, JobMatch preprint on SSRN (abstract 7540530)
 - B.E. CSE, Thapar Institute - CGPA 9.71, top 0.5% merit scholarship
-- 1,724 LeetCode (568 easy / 917 medium / 239 hard, rating ~1,693) · 450+ Topmate sessions at 4.3/5
+- 1,724 LeetCode (568 easy / 917 medium / 239 hard, rating ~1,693) · 460+ Topmate sessions at 4.3/5
 
 ---
 
@@ -50,8 +50,8 @@
 <div align="center">
 
 [![Open Source](https://img.shields.io/badge/Open%20Source-RAG%20%26%20Agent%20Systems-21262D?style=flat-square&labelColor=161B22&logo=github&logoColor=E8C547)](https://github.com/Harsh23Kashyap)
-[![Upstream Projects](https://img.shields.io/badge/Upstream%20Projects-25%2B-21262D?style=flat-square&labelColor=161B22&logo=github&logoColor=E8C547)](https://github.com/Harsh23Kashyap?tab=repositories&q=&type=source)
-[![Repositories](https://img.shields.io/badge/Repositories-660-21262D?style=flat-square&labelColor=161B22&logo=github&logoColor=E8C547)](https://github.com/Harsh23Kashyap?tab=repositories)
+[![Upstream Projects](https://img.shields.io/badge/Upstream%20Projects-27%2B-21262D?style=flat-square&labelColor=161B22&logo=github&logoColor=E8C547)](https://github.com/Harsh23Kashyap?tab=repositories&q=&type=source)
+[![Repositories](https://img.shields.io/badge/Repositories-737-21262D?style=flat-square&labelColor=161B22&logo=github&logoColor=E8C547)](https://github.com/Harsh23Kashyap?tab=repositories)
 
 </div>
 
@@ -73,7 +73,7 @@
 - **HallucinationNerd** — published in MDPI Information
 - **JobMatch** — SSRN preprint (abstract 7540530)
 - **DataFusion cost model** — research with Professor Boris Grot at the University of Edinburgh
-- **ScientficPerplexity** — with UBC
+- **ScientificPerplexity** — with UBC
 - **Whamm monitor overhead across compiler tiers** — independent, self-directed, unpublished: kept a 2025 OOPSLA paper's instrumented WebAssembly modules fixed and changed only the compiler. On V8, instruction counting's share of run time fell to 0.30 while the two per-site monitors rose to 2.12 and 2.24 times, in 23 of 24 programs. [repo](https://github.com/Harsh23Kashyap/whamm-tier-overhead) · [site](https://harsh23kashyap.github.io/whamm-tier-overhead/)
 - **GraB against random reshuffling, 7 seeds** — independent, self-directed, unpublished: NumPy reimplementation of the paper's MNIST experiment, sealed plan, 7 fresh seeds. GraB's epoch-10 training loss was lower on 7 of 7 seeds, mean gap 0.0287 (95% interval 0.0220 to 0.0354). [repo](https://github.com/Harsh23Kashyap/grab-permutation-order-check) · [site](https://harsh23kashyap.github.io/grab-permutation-order-check/)
 
@@ -116,7 +116,7 @@
 | <img src="https://raw.githubusercontent.com/Harsh23Kashyap/Harsh23Kashyap/master/assets/logos/ucla.png" height="44" alt="UCLA" /> | **University of California, Los Angeles** | NDN (Named Data Networking) · Ownly |
 | <img src="https://raw.githubusercontent.com/Harsh23Kashyap/Harsh23Kashyap/master/assets/logos/edinburgh.png" height="44" alt="Edinburgh" /> | **University of Edinburgh** | Odyssey / DataFusion cost model (Prof. Boris Grot) |
 | <img src="https://raw.githubusercontent.com/Harsh23Kashyap/Harsh23Kashyap/master/assets/logos/thapar.png" height="44" alt="Thapar" /> | **Thapar Institute** | HS Pannu — demosaicing research |
-| <img src="https://raw.githubusercontent.com/Harsh23Kashyap/Harsh23Kashyap/master/assets/logos/ubc.png" height="44" alt="UBC" /> | **University of British Columbia** | ScientficPerplexity — scientific literature query system (Prof. L.A.K.S.) |
+| <img src="https://raw.githubusercontent.com/Harsh23Kashyap/Harsh23Kashyap/master/assets/logos/ubc.png" height="44" alt="UBC" /> | **University of British Columbia** | ScientificPerplexity — scientific literature query system (Prof. L.A.K.S.) |
 
 </details>
 
@@ -129,7 +129,7 @@
 | [**HallucinationNerd**](https://www.mdpi.com/2078-2489/17/11/1053) | MDPI Information 17(11):1053, 2026 · DOI 10.3390/info17111053 | Second author, published |
 | [**An Auditable, Calibrated, and Explainable Multi-Agent System for Job-Candidate Recommendation**](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7540530) | SSRN preprint, 2026 (abstract 7540530) | Co-first and corresponding author |
 | [**When Is the Expensive Method Worth It? A Content-Driven Analysis of Classical Bayer Demosaicing**](https://arxiv.org/abs/2611.20854) | arXiv preprint, 2026; submitted to Signal, Image and Video Processing | Second author |
-| **Monitoring Unplanned Construction Using Satellite Change Detection** | AIDLHCSY 2027 | Co-author, submitted |
+| [**Monitoring Unplanned Construction Using Satellite Change Detection**](https://arxiv.org/abs/2611.24190) | arXiv preprint, 2026; submitted to AIDLHCSY 2027 | Co-author |
 | **NewsNerd** | NYU, Prof. Dennis Shasha | Active research |
 
 ---
@@ -366,7 +366,7 @@ Chatify (formerly CustomChat) - a configurable chat app with source-backed answe
 <div align="center">
 
 [![Open Source](https://img.shields.io/badge/Open%20Source-RAG%20%26%20Agent%20Systems-21262D?style=flat-square&labelColor=161B22&logo=github&logoColor=E8C547)](#where-im-heading)
-[![Contributions YTD](https://img.shields.io/badge/Contributions%20(2025--26)-1%2C895-21262D?style=flat-square&labelColor=161B22&logo=github&logoColor=E8C547)](https://github.com/Harsh23Kashyap)
+[![Contributions YTD](https://img.shields.io/badge/Contributions%20(2025--26)-12%2C646-21262D?style=flat-square&labelColor=161B22&logo=github&logoColor=E8C547)](https://github.com/Harsh23Kashyap)
 [![IICC](https://img.shields.io/badge/IICC%20(AICTE)-89th%20%2F%20100K-21262D?style=flat-square&labelColor=161B22)](https://harshkashyapportfolio.netlify.app/)
 [![Innovation Deck](https://img.shields.io/badge/Apple%20Innovation%20Deck-350%2B%20Submissions-21262D?style=flat-square&labelColor=161B22)](https://harshkashyapportfolio.netlify.app/)
 [![TIET Merit](https://img.shields.io/badge/TIET%20Merit-Top%200.5%25-21262D?style=flat-square&labelColor=161B22)](https://harshkashyapportfolio.netlify.app/)
